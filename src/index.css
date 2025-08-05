@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+:root{
+  --colorBack: #34729c;
+  --backgroundColor: #6cb1da;
+  --boxShadow: #d1ecff;
+  --primarycolor: #1e5470;
+  --defaultColor: #6ec1d1;
+  --textcolor: #c8eaec;
+}
+
+
+
+@theme{
+  --font-cavier: cavier, 'san-serif';
+  --font-roable: roable, 'san-serif';
+  --font-milcora: milcora, 'san-serif';
+  --font-garaigit: Garaigit, 'san-serif';
+  --font-moonic: moonic, 'san-serif';
+  --font-cabinet: cabinet, 'san-serif';
+}
+
+@font-face {
+  font-family: 'cavier';
+  font-style: normal;
+  font-weight: 700 900; 
+  font-display: swap;
+  src: url('./Fonts/caviar-dreams-webfont/CaviarDreams_Bold.woff') format('truetype');
+}
+
+@font-face {
+  font-family: 'cabinet';
+  font-style: normal;
+  font-weight: 700 900; 
+  font-display: swap;
+  src: url('./Fonts/cabinet-grotesk-webfont/CabinetGrotesk-Regular.woff') format('truetype');
+}
+
+@font-face {
+  font-family: 'roable';
+  font-style: normal;
+  font-weight: 700 900; 
+  font-display: swap;
+  src: url('./Fonts/roable/Roabla-DemoVersion-Regular.otf') format('truetype');
+}
+
+@font-face {
+  font-family: 'milcora';
+  font-style: normal;
+  font-weight: 700 900; 
+  font-display: swap;
+  src: url('./Fonts/milcora-font/milcora.otf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Garaigit';
+  font-style: normal;
+  font-weight: 700 900; 
+  font-display: swap;
+  src: url('./Fonts/Garaigit/Garaigit.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'moonic';
+  font-style: normal;
+  font-weight: 700 900; 
+  font-display: swap;
+  src: url('./Fonts/moonic-font/moonic.otf') format('truetype');
+}
+
+.heading{
+    box-shadow: 2px 2px 4px black;
+  background: linear-gradient(30deg, var(--color-black) 0%, var(--primarycolor) 100%);
+}
+
+.audx{
+    transition: 2s;
+}
+.comp{
+    box-shadow: 2px 2px 4px black;
+
+    
+}
+.comp:hover{
+    box-shadow: 4px 4px 8px var(--boxShadow);
+    cursor: pointer;
+    transition: 2s;
+}
+.pc{
+       background:
+    linear-gradient(90deg, rgba(52, 114, 156, 0.7) 0%, rgba(30, 84, 112, 0.7) 100%),
+    url('./assets/images/maintan.jpeg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
+.pc2{
+    background: url('./assets/images/road.jpeg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+.footer{
+    background: linear-gradient(90deg, var(--colorBack) 0%, var(--primarycolor) 100%);
+    box-shadow: 2px 2px 4px black;
+    
+}
